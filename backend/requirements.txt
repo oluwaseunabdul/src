@@ -1,0 +1,73 @@
+"""
+Backend requirements for Publish or Perish.
+Install with: pip install -r requirements.txt
+"""
+
+# Core Framework
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.9
+
+# Database
+sqlalchemy==2.0.31
+asyncpg==0.29.0
+psycopg2-binary==2.9.9
+alembic==1.13.2
+
+# Pydantic v2
+pydantic==2.8.2
+pydantic-settings==2.4.0
+
+# Authentication
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.2.0
+
+# Async task queue
+celery==5.4.0
+redis==5.0.7
+
+# HTTP client for API calls
+httpx==0.27.0
+aiohttp==3.10.1
+
+# Data processing
+numpy==2.0.1
+pandas==2.2.2
+scipy==1.14.0
+
+# Trend forecasting (optional)
+prophet==1.1.5
+
+# Semantic analysis (optional, for AI features)
+sentence-transformers==3.0.1
+
+# Export formats
+bibtexparser==1.4.1
+ris==0.1.1
+
+# Validation
+email-validator==2.2.0
+
+# Monitoring & logging
+structlog==24.4.0
+prometheus-client==0.20.0
+opentelemetry-api==1.25.0
+opentelemetry-sdk==1.25.0
+
+# Testing
+pytest==8.3.2
+pytest-asyncio==0.23.8
+pytest-cov==5.0.0
+httpx==0.27.0
+
+# Development
+ruff==0.5.5
+black==24.4.2
+mypy==1.11.0
+
+# Rate limiting
+slowapi==0.1.9
+
+# CORS handling (included with FastAPI but explicit for clarity)
+starlette==0.37.2

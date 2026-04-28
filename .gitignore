@@ -1,0 +1,65 @@
+```
+# Dependencies
+backend/venv/
+backend/.venv/
+frontend/node_modules/
+backend/__pycache__/
+backend/app/__pycache__/
+backend/app/api/__pycache__/
+backend/app/core/__pycache__/
+backend/app/db/__pycache__/
+backend/app/models/__pycache__/
+backend/app/schemas/__pycache__/
+backend/app/services/__pycache__/
+backend/app/tasks/__pycache__/
+backend/app/utils/__pycache__/
+
+# Build artifacts
+backend/dist/
+backend/build/
+frontend/dist/
+frontend/build/
+backend/target/
+frontend/target/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backend specific
+backend/.mypy_cache/
+backend/.pytest_cache/
+backend/.coverage
+
+# Frontend specific
+frontend/.vite/
+frontend/.cache/
+```
